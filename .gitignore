@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Project specific
+uploads/
+pdf_reports/
+*.log
+*.mat
+*.joblib
+*.json
+Audit_*.json
+ASD_Report_*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
